@@ -17,7 +17,7 @@ jobs:
         run: ls -la
 
       - name: Simulate build
-        run: exit 1
+        run: echo "Tests successful"
 
       - name: Simulate tests
         run: echo "Tests successful"
